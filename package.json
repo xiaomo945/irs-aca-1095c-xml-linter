@@ -1,0 +1,47 @@
+{
+  "name": "irs-aca-1095c-xml-linter",
+  "displayName": "IRS ACA 1095-C AIR XML Preflight Linter",
+  "description": "Free local IRS ACA 1094-C/1095-C AIR XML & CSV linter: checks SSN prefixes, Line 14/15/16 safe harbor rules & 2026 9.96% affordability with zero SSN uploads.",
+  "version": "1.0.0",
+  "publisher": "flyinghippo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/irs-aca-1095c-xml-linter.git"
+  },
+  "homepage": "https://tryouraitools.com/tools/aca-1095c-xml-validator/?utm_source=vscode_mkt&utm_medium=ext&utm_campaign=irs_aca_1095c_2027",
+  "icon": "media/icon.png",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Linters", "Other"],
+  "keywords": ["irs aca", "1095-c", "1094-c", "air xml", "4980h", "line 14", "line 15", "safe harbor", "sarif", "hr compliance"],
+  "activationEvents": [
+    "onCommand:irsAca1095c.scanWorkspace",
+    "onCommand:irsAca1095c.exportSarif",
+    "onCommand:irsAca1095c.openWebTool",
+    "onCommand:irsAca1095c.openUpgrade",
+    "onCommand:irsAca1095c.copyExpenseNote",
+    "onView:irsAca1095cView",
+    "onLanguage:xml",
+    "onLanguage:csv"
+  ],
+  "main": "./src/extension.js",
+  "scripts": {
+    "test": "node --test tests/aca.test.mjs",
+    "package": "node scripts/build-vsix.mjs"
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [{ "id": "irs-aca-1095c-xml-linter", "title": "ACA 1095-C AIR", "icon": "media/sidebar-icon.svg" }]
+    },
+    "views": {
+      "irs-aca-1095c-xml-linter": [{ "id": "irsAca1095cView", "name": "1095-C AIR Preflight" }]
+    },
+    "commands": [
+      { "command": "irsAca1095c.scanWorkspace", "title": "ACA 1095-C: Lint AIR XML/CSV Locally (Zero Upload)" },
+      { "command": "irsAca1095c.exportSarif", "title": "ACA 1095-C: Export Masked SARIF 2.1.0 Report" },
+      { "command": "irsAca1095c.openWebTool", "title": "ACA 1095-C: Open Interactive Web Validator" },
+      { "command": "irsAca1095c.openUpgrade", "title": "ACA 1095-C: Unlock $9 30d Solo or $49 90d Team Pass" },
+      { "command": "irsAca1095c.copyExpenseNote", "title": "ACA 1095-C: Copy 60s Manager Expense Note (PDF/VAT Receipt)" }
+    ]
+  }
+}
