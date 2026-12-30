@@ -17,7 +17,7 @@ Validate **IRS Form 1094-C / 1095-C AIR XML** (`Form1095CUpstreamDetail`) and CS
 - Exports SSN-masked SARIF 2.1.0 locally for CI gates.
 
 ## Optional Companion Web Tool & Hosted MCP Passes
-- **Web Validator (`2 free calls/day per IP`)**: [tryouraitools.com/tools/aca-1095c-xml-validator/](https://tryouraitools.com/tools/aca-1095c-xml-validator/?utm_source=vscode_mkt&utm_medium=readme&utm_campaign=irs_aca_1095c_2027)
+- **Web Validator (`2 free calls/day per IP`)**: [tryouraitools.com/tools/aca-1095c-xml-validator/](https://tryouraitools.com/tools/aca-1095c-xml-validator/?utm_source=github&utm_medium=readme&utm_campaign=irs_aca_1095c_2027)
 - **30-Day Solo Pass (`$9` one-time, 1,000 checks, zero auto-renew)**: `https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx`
 - **90-Day Team Pass (`$49` one-time, up to 5 devs, 15,000 shared checks, zero auto-renew)**: `https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce`
 - **Key Claim & `mcp.json`**: `https://us-compliance-api.tryouraitools.com/claim`
