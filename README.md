@@ -23,3 +23,7 @@ Validate **IRS Form 1094-C / 1095-C AIR XML** (`Form1095CUpstreamDetail`) and CS
 - **Key Claim & `mcp.json`**: `https://us-compliance-api.tryouraitools.com/claim`
 
 > Technical XML/CSV preflight only; not tax, benefits, or legal advice.
+
+## Feedback & Reviews
+
+Found a real issue caught before CI/prod? Please [leave a quick review on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.irs-aca-1095c-xml-linter&ssr=false#review-details) (or open a GitHub issue) so we can prioritize new checks.
