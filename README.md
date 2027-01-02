@@ -4,6 +4,11 @@
 
 **[Install from Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.irs-aca-1095c-xml-linter)** · Quick Open: `ext install flyinghippo.irs-aca-1095c-xml-linter`
 
+```bash
+code --install-extension flyinghippo.irs-aca-1095c-xml-linter
+```
+
+
 
 Validate **IRS Form 1094-C / 1095-C AIR XML** (`Form1095CUpstreamDetail`) and CSV rosters locally inside VS Code before ACA filing. **Zero employee names or SSNs leave your machine**, and diagnostics/SARIF exports automatically mask SSNs to last-4 (`XXX-XX-1234`).
 
